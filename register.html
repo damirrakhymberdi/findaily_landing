@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinDaily — Регистрация</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="auth">
+    <section class="authCard" aria-label="Register form">
+      <header class="authHead">
+        <div class="authBrand">FinDaily</div>
+        <div class="authTitle muted">Регистрация</div>
+      </header>
+
+      <form class="authForm" action="#" method="post">
+        <label class="authLabel muted small" for="email">Email</label>
+        <input class="authInput" id="email" name="email" type="email" autocomplete="email" required />
+
+        <label class="authLabel muted small" for="password">Пароль</label>
+        <input class="authInput" id="password" name="password" type="password" autocomplete="new-password" required />
+
+        <label class="authLabel muted small" for="roleSelect">Роль</label>
+        <select class="authSelect" id="roleSelect" name="role" required>
+          <option value="" selected disabled>— выберите роль —</option>
+          <option value="investor">Инвестор</option>
+          <option value="entrepreneur">Предприниматель</option>
+        </select>
+
+        <button class="btn btn--primary authSubmit" type="submit">Зарегистрироваться</button>
+
+        <p class="authFooter muted small">
+          Уже есть аккаунт? <a class="authLink" href="login.html">Войти</a>
+        </p>
+        <p class="authFooter muted small">
+          <a class="authLink" href="index.html">На главную</a>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
